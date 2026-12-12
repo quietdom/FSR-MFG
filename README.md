@@ -1,6 +1,6 @@
 # LarpCity OptiScaler XeFG / XeSS setups (AMD)
 
-Configs and notes for running GTA VI (Xbox Series build 1.0.2.1) on
+Configs and notes for running the Xbox Series build (1.0.2.1) on
 LarpCity with OptiScaler frame generation on an AMD card. Everything
 here was tested on an RX 6800 / i7-11700K / 32 GB at 1920x1080.
 
@@ -88,6 +88,10 @@ Insert instead of F7. Undo is the reverse rename.
 
 Merge the keys into your existing `OptiScaler.ini` rather than
 replacing the whole file.
+
+Other runners (Neo, Darner, MiniXS/MiniVI, CNF/Gimzzy)? Experimental
+notes in `docs/porting.md` — same keys, same chain order, verified
+only on LarpCity (and Neo smoke-tested).
 
 ## Latency note
 
