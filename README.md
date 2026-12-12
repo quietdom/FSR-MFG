@@ -89,6 +89,16 @@ Insert instead of F7. Undo is the reverse rename.
 Merge the keys into your existing `OptiScaler.ini` rather than
 replacing the whole file.
 
+## UED/VVC unlocker payload (optional)
+
+The Ultimate/Vintage unlocker's payload (`xinput1_4.dll`) sits in the
+game `bin\` next to everything above — separate DLL name, so it does
+not interfere with the Menyoo/OptiScaler chain. `scripts/install-ued-payload.ps1`
+installs it with backup/undo (hash-checked against the published
+bundled payload). Its `larp.exe` patch only applies to recognised
+stock builds; custom builds get controller support only. Source:
+Qu34tin/VI-Larp-UED-VVC-Unlocker (installer MIT, payload as-is).
+
 ## Other ports (experimental)
 
 Same keys should carry to other runners of this game build, but only
