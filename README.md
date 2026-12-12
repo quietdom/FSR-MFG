@@ -89,9 +89,24 @@ Insert instead of F7. Undo is the reverse rename.
 Merge the keys into your existing `OptiScaler.ini` rather than
 replacing the whole file.
 
-Other runners (Neo, Darner, MiniXS/MiniVI, CNF/Gimzzy)? Experimental
-notes in `docs/porting.md` — same keys, same chain order, verified
-only on LarpCity (and Neo smoke-tested).
+## Other ports (experimental)
+
+Same keys should carry to other runners of this game build, but only
+LarpCity is verified. Porting recipe, in order:
+
+1. Close the game. Merge the config keys above into the runner exe
+   folder's `OptiScaler.ini`.
+2. Load a save / enter the world before judging anything — menus
+   report the upscaler inactive and can read 2X. Both are normal.
+3. Confirm dispatch in the stats overlay (your multiplier, e.g.
+   `(XeFG 4x)`), not just a higher fps number.
+
+Per-runtime status: LarpCity verified; the Neo C++ build smoke-tested
+(XeFG comes up, XeSS output looks soft on RDNA2 — FSR31 recommended
+there too). Darner, MiniXS/MiniVI and CNF/Gimzzy builds are untested
+by us; Menyoo supports those runners itself, keep the same
+front-chain order and re-check dispatch in gameplay. Full notes and
+failure shapes in `docs/porting.md`.
 
 ## Latency note
 
